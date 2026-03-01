@@ -1,7 +1,7 @@
 package com.example.springdemo.service;
 
 import org.springframework.stereotype.Component;
-
+// тест
 @Component
 public class EmailService implements MessageService {
 
